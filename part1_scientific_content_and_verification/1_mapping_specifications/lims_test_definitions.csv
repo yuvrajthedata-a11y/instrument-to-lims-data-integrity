@@ -1,0 +1,5 @@
+test_code,test_name,unit,decimals,lsl,usl,loq,method_id,instrument_software
+SEC_MAIN,SEC-HPLC Main Peak,%,1,95.0,,,QCM-0101,Empower 3
+SEC_HMW,SEC-HPLC HMW Species,%,1,,3.0,0.1,QCM-0101,Empower 3
+POTENCY,Cell-Based Relative Potency,%,0,70.0,130.0,,QCM-0205,SoftMax Pro
+VG_TITER,Vector Genome Titer (ddPCR),vg/mL,2,8000000000000.0,16000000000000.0,,QCM-0310,QX Manager

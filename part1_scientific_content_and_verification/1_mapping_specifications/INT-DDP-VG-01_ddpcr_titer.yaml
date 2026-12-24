@@ -1,0 +1,19 @@
+interface_id: INT-DDP-VG-01
+spec_version: "1.0"
+method_id: QCM-0310
+source_software: QX Manager
+file_pattern: "ddpcr_TITER_*.csv"
+required_columns: ["Run ID", "Sample", "Well", "Conc(copies/uL)", "Dilution Factor", "Reaction-to-Sample Factor"]
+column_aliases: {}
+sample_id_column: Sample
+sample_type_column: null
+include_sample_types: []
+version_column: null
+system_suitability_column: null
+results:
+  - test_code: VG_TITER
+    row_filter: {}
+    value_column: "Conc(copies/uL)"
+    reportable_rule: mean_of_wells
+    transform: ddpcr_to_vg_per_ml          # copies/uL x dilution x reaction factor x 1000 uL/mL
+    rounding: significant_figures_3

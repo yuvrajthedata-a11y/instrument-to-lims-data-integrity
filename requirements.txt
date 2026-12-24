@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+pyyaml>=6.0
+matplotlib>=3.7
+pytest>=7.0
+# Part 2 (optional, not needed for the offline demo): dbt-snowflake>=1.7

@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: lims
+    schema: raw_lims
+    loaded_at_field: _fivetran_synced
+    freshness: {warn_after: {count: 2, period: hour}, error_after: {count: 6, period: hour}}
+    tables: [{name: results}, {name: sample_worklist}]
+  - name: benchling
+    schema: raw_benchling
+    tables: [{name: batches}]
+  - name: veeva
+    schema: raw_veeva
+    tables: [{name: quality_events}]

@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: stg_lims__results
+    columns:
+      - name: lims_result_id
+        tests: [unique, not_null]
+      - name: test_code
+        tests: [{accepted_values: {values: ['SEC_MAIN','SEC_HMW','POTENCY','VG_TITER']}}]
+  - name: stg_lims__sample_worklist
+    columns:
+      - name: batch_id
+        tests: [not_null, {relationships: {to: ref('stg_benchling__batches'), field: batch_id}}]

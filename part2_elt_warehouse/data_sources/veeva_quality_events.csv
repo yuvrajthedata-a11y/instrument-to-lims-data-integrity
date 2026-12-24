@@ -1,0 +1,6 @@
+record_number,record_type,title,state,root_cause,linked_capa
+DEV-2025-0201,Deviation,Assay control out of statistical control – SEC and potency runs 2025-09-10,Closed,Reference standard handling,CAPA-2025-052
+DEV-2025-0202,Deviation,Instrument-to-LIMS reconciliation: duplicate and stale-version results,Closed,Lab bus retry / no re-send on reprocessing,CAPA-2025-051
+DEV-2025-0203,Deviation,Sample ID entered incorrectly in Empower sample set,Closed,Manual sample-set entry,CAPA-2025-053
+CC-2025-0412,Change Control,Empower upgrade: mapping spec INT-EMP-SEC-01 v1.0 -> v1.1,Closed,N/A,
+CC-2025-0420,Change Control,Lab bus v2: idempotent transfer + auto re-send on reprocessing,Closed,N/A,CAPA-2025-051

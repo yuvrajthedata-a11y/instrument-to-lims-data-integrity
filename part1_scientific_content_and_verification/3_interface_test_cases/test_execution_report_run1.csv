@@ -1,0 +1,13 @@
+test_id,requirement,acceptance_criterion,expected_outcome,actual_outcome,result,findings
+TC01,Rounding at a half boundary uses ROUND HALF-UP,SEC_HMW = 2.3 (mean 2.25),TRANSFERRED,TRANSFERRED,FAIL,"SEC_HMW: expected 2.3, actual 2.2"
+TC02,Round once at the reportable step (no intermediate rounding),SEC_MAIN = 98.1 (mean 98.05),TRANSFERRED,TRANSFERRED,PASS,
+TC03,Reportable = mean of 3 injections,SEC_MAIN = 98.2; SEC_HMW = 1.1,TRANSFERRED,TRANSFERRED,PASS,
+TC04,Potency fraction converted to percent,POTENCY = 98,TRANSFERRED,TRANSFERRED,PASS,
+TC05,ddPCR copies/uL converted to vg/mL; 3 significant figures,VG_TITER = 1.20E13 vg/mL,TRANSFERRED,TRANSFERRED,PASS,
+TC06,Result below LOQ reported as text,SEC_HMW text = <0.1 and no numeric value,TRANSFERRED,TRANSFERRED,FAIL,"SEC_HMW: expected <0.1, actual 0.1"
+TC07,OOS result is transferred (not blocked or altered),SEC_MAIN = 94.6,TRANSFERRED,TRANSFERRED,PASS,
+TC08,System-suitability failure travels with the result,sst_status = Fail,TRANSFERRED,TRANSFERRED,PASS,
+TC09,Reference standards are not transferred as sample results,No LIMS result created,NO_RESULT,NO_RESULT,PASS,
+TC10,Sample ID whitespace trimmed,sample_id = S-TC-0010,TRANSFERRED,TRANSFERRED,PASS,
+TC11,Upgraded Empower export (renamed column) is rejected by spec v1.0,File REJECTED; no LIMS results,REJECTED,REJECTED,PASS,
+TC12,Spec v1.1 on upgraded export gives identical results to pre-upgrade,Identical sample/test/value,TRANSFERRED,TRANSFERRED,PASS,

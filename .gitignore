@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.db
+part2_elt_warehouse/dbt/target/
+part2_elt_warehouse/dbt/logs/
+profiles.yml
+.env

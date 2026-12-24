@@ -1,0 +1,4 @@
+Plate ID,Sample,Sample Type,EC50 (ng/mL),Relative Potency,Parallelism,Read Time
+PL-20250904-A,RS-MAB-2024A,Reference,12.281,1.0,Pass,2025-09-04 14:00:00
+PL-20250904-A,S-25-1022,Test,,0.9097,Pass,2025-09-04 14:00:00
+PL-20250904-A,S-25-1023,Test,,1.0818,Pass,2025-09-04 14:00:00

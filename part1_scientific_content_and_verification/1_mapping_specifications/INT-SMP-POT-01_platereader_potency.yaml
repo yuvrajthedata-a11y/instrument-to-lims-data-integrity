@@ -1,0 +1,19 @@
+interface_id: INT-SMP-POT-01
+spec_version: "1.0"
+method_id: QCM-0205
+source_software: SoftMax Pro
+file_pattern: "platereader_POT_*.csv"
+required_columns: ["Plate ID", "Sample", "Sample Type", "Relative Potency", "Parallelism"]
+column_aliases: {}
+sample_id_column: Sample
+sample_type_column: Sample Type
+include_sample_types: ["Test"]
+version_column: null
+system_suitability_column: Parallelism
+results:
+  - test_code: POTENCY
+    row_filter: {}
+    value_column: "Relative Potency"
+    reportable_rule: single
+    transform: multiply_100                 # reader exports a fraction (0.98) ; LIMS expects % (98)
+    rounding: decimals

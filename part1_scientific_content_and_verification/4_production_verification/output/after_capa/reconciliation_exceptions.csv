@@ -1,0 +1,5 @@
+sample_id,test_code,source_value,source_version,source_file,lims_rows,reported_value,reported_text,lims_version,status,requires_investigation,check
+S-25-01027,SEC_HMW,2.223,1.0,empower_SEC_20250905.csv,,,,,UNMATCHED_SOURCE_ID,True,Completeness
+S-25-01027,SEC_MAIN,97.27699999999999,1.0,empower_SEC_20250905.csv,,,,,UNMATCHED_SOURCE_ID,True,Completeness
+S-25-1027,SEC_HMW,,,,,,,,MISSING_IN_LIMS,True,Completeness
+S-25-1027,SEC_MAIN,,,,,,,,MISSING_IN_LIMS,True,Completeness

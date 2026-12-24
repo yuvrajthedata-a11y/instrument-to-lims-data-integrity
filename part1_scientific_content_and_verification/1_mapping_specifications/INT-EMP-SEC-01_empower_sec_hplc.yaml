@@ -1,0 +1,29 @@
+# Mapping specification: Empower 3 SEC-HPLC  ->  LIMS
+# Owner of this specification (scientific content): QC Scientist (Data).
+# The lab bus platform that implements it is configured and administered by Lab Informatics / IT-OT.
+interface_id: INT-EMP-SEC-01
+spec_version: "1.0"
+method_id: QCM-0101
+source_software: Empower 3
+file_pattern: "empower_SEC_*.csv"
+required_columns: ["Sample Set ID", "SampleName", "Sample Type", "Inj", "Peak Name", "% Area", "Result Id", "Result Version", "System Suitability"]
+column_aliases: {}            # v1.1 adds {"Area %": "% Area"} after the Empower upgrade (CC-2025-0412, test cases TC11-TC12)
+sample_id_column: SampleName
+sample_type_column: Sample Type
+include_sample_types: ["Unknown"]
+version_column: Result Version
+system_suitability_column: System Suitability
+results:
+  - test_code: SEC_MAIN
+    row_filter: {"Peak Name": "Main"}
+    value_column: "% Area"
+    reportable_rule: mean_of_injections     # per method QCM-0101: mean of 3 injections
+    transform: none
+    rounding: decimals                      # round half-up, ONLY at the reportable step
+  - test_code: SEC_HMW
+    row_filter: {"Peak Name": "HMW"}
+    value_column: "% Area"
+    reportable_rule: mean_of_injections
+    transform: none
+    rounding: decimals
+    below_loq_text: "<0.1"                  # LOQ 0.1 % -> report text, not a number

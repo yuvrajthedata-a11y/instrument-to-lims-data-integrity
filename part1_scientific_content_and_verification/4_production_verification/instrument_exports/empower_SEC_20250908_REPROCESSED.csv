@@ -1,0 +1,10 @@
+Sample Set ID,SampleName,Sample Type,Inj,Peak Name,% Area,Result Id,Result Version,Processing Method,Date Acquired,System Suitability
+SS-20250908-01,S-25-1031,Unknown,1,Main,98.83800000000001,RX50171,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 10:00:00,Pass
+SS-20250908-01,S-25-1031,Unknown,1,HMW,0.6620000000000001,RX50172,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 10:00:00,Pass
+SS-20250908-01,S-25-1031,Unknown,1,LMW,0.5,RX50173,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 10:00:00,Pass
+SS-20250908-01,S-25-1031,Unknown,2,Main,98.935,RX50174,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 11:00:00,Pass
+SS-20250908-01,S-25-1031,Unknown,2,HMW,0.565,RX50175,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 11:00:00,Pass
+SS-20250908-01,S-25-1031,Unknown,2,LMW,0.5,RX50176,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 11:00:00,Pass
+SS-20250908-01,S-25-1031,Unknown,3,Main,98.644,RX50177,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 12:00:00,Pass
+SS-20250908-01,S-25-1031,Unknown,3,HMW,0.8560000000000001,RX50178,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 12:00:00,Pass
+SS-20250908-01,S-25-1031,Unknown,3,LMW,0.5,RX50179,2,"SEC_QCM0101_v3 (manual reintegration, reason: baseline)",2025-09-08 12:00:00,Pass

@@ -1,0 +1,9 @@
+tests/test_reference_calculator.py::test_half_up_rounding_rule_R3 PASSED [ 12%]
+tests/test_reference_calculator.py::test_significant_figures_rule_R4 PASSED [ 25%]
+tests/test_reference_calculator.py::test_unit_conversion_rule_R2_ddpcr PASSED [ 37%]
+tests/test_reference_calculator.py::test_loq_rule_R5 PASSED              [ 50%]
+tests/test_reference_calculator.py::test_spec_v10_rejects_upgraded_export PASSED [ 62%]
+tests/test_reference_calculator.py::test_spec_v11_upgraded_export_matches_pre_upgrade PASSED [ 75%]
+tests/test_reference_calculator.py::test_checker_detects_platform_defects_in_run1 PASSED [ 87%]
+tests/test_reference_calculator.py::test_checker_passes_run2_after_fix PASSED [100%]
+============================== 8 passed in 2.79s ===============================

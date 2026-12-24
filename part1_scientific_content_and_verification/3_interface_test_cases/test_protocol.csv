@@ -1,0 +1,13 @@
+test_id,requirement,rule,spec,input_file,acceptance_criterion
+TC01,Rounding at a half boundary uses ROUND HALF-UP,R3,INT-EMP-SEC-01 v1.0,TC01_empower_SEC.csv,"SEC_HMW = 2.3 (mean 2.25)"
+TC02,Round once at the reportable step (no intermediate rounding),R1 R3,INT-EMP-SEC-01 v1.0,TC02_empower_SEC.csv,"SEC_MAIN = 98.1 (mean 98.05)"
+TC03,Reportable = mean of 3 injections,R1,INT-EMP-SEC-01 v1.0,TC03_empower_SEC.csv,"SEC_MAIN = 98.2; SEC_HMW = 1.1"
+TC04,Potency fraction converted to percent,R2 R3,INT-SMP-POT-01 v1.0,TC04_platereader_POT.csv,"POTENCY = 98"
+TC05,ddPCR copies/uL converted to vg/mL; 3 significant figures,R2 R4,INT-DDP-VG-01 v1.0,TC05_ddpcr_TITER.csv,"VG_TITER = 1.20E13 vg/mL"
+TC06,Result below LOQ reported as text,R5,INT-EMP-SEC-01 v1.0,TC06_empower_SEC.csv,"SEC_HMW text = <0.1 and no numeric value"
+TC07,OOS result is transferred (not blocked or altered),R1,INT-EMP-SEC-01 v1.0,TC07_empower_SEC.csv,"SEC_MAIN = 94.6"
+TC08,System-suitability failure travels with the result,R9,INT-EMP-SEC-01 v1.0,TC08_empower_SEC.csv,"sst_status = Fail"
+TC09,Reference standards are not transferred as sample results,R6,INT-EMP-SEC-01 v1.0,TC09_empower_SEC.csv,"No LIMS result created"
+TC10,Sample ID whitespace trimmed,R7,INT-EMP-SEC-01 v1.0,TC10_empower_SEC.csv,"sample_id = S-TC-0010"
+TC11,Upgraded Empower export (renamed column) is rejected by spec v1.0,Spec conformance,INT-EMP-SEC-01 v1.0,TC11_empower_after_upgrade.csv,"File REJECTED; no LIMS results"
+TC12,Spec v1.1 on upgraded export gives identical results to pre-upgrade,Regression,INT-EMP-SEC-01 v1.1,TC11_empower_after_upgrade.csv vs TC12_empower_before_upgrade.csv,"Identical sample/test/value"
