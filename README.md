@@ -4,6 +4,10 @@
 
 ![Ownership and data flow](docs/images/architecture.png)
 
+## Technical presentation
+
+[Can QC trust the result in LIMS?](presentation/) is a 20-minute case study with a downloadable PowerPoint, timed speaker notes and links to the underlying checks.
+
 ## What this repo shows
 In a digital QC lab, the **lab bus platform is configured and administered by Lab Informatics / IT-OT**. The QC Scientist (Data) owns the **scientific and data-quality dimension**:
 
