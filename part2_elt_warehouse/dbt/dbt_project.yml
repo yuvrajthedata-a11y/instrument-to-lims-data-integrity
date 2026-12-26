@@ -5,3 +5,5 @@ models:
   qc_warehouse:
     staging: {+materialized: view}
     marts:   {+materialized: table}
+    silver: {+materialized: table}
+    gold: {+materialized: view}

@@ -1,0 +1,6 @@
+check,exception_rows
+assert_every_requested_test_received,2
+assert_no_unrequested_result,0
+assert_one_active_result_per_sample_test,2
+assert_request_grain,0
+assert_result_contract,0

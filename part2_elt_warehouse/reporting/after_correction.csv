@@ -1,0 +1,7 @@
+test_code,receipt_status,requests
+POTENCY,Single valid format,20
+SEC_HMW,Missing,1
+SEC_HMW,Single valid format,29
+SEC_MAIN,Missing,1
+SEC_MAIN,Single valid format,29
+VG_TITER,Single valid format,10
